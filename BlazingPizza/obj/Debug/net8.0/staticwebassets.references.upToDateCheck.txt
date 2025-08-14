@@ -1,0 +1,2 @@
+C:\Users\m.czepek\Source\Repos\BlazingPizzaWorkshop\modules\6-PWA\BlazingPizza.Client\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\m.czepek\Source\Repos\BlazingPizzaWorkshop\modules\6-PWA\BlazingPizza.ComponentsLibrary\obj\Debug\net8.0\staticwebassets.build.json
